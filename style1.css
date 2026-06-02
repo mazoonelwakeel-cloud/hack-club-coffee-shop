@@ -1,0 +1,68 @@
+h1{
+color:bisque;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+text-align: center;
+}
+p1{
+color:bisque;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+text-align: center;
+text-decoration: wavy;
+font-size: larger;
+
+}
+h2{
+color: darkseagreen;
+text-align: left;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-weight: bold;
+margin: auto;
+text-decoration: underline;
+}
+li{
+color: crimson;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body {
+    background:
+        url("doodles.svg"),
+        linear-gradient(
+            135deg,
+            #2a1020,
+            #381425,
+            #22101c
+        );
+
+    background-repeat: repeat;
+    background-size: 400px, cover;
+    color: white;
+    min-height: 100vh;
+}
+p{
+    color: crimson;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.order-btn{
+    background: linear-gradient(135deg,#ff5c7a,#ff4d6d);
+
+    color:white;
+    border:none;
+
+    padding:18px 40px;
+
+    font-size:20px;
+    font-weight:700;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    transition:all .3s ease;
+
+    box-shadow:0 8px 20px rgba(255,77,109,.35);
+}
+
+.order-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 30px rgba(255,77,109,.55);
+}
